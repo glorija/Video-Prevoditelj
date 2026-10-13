@@ -1,0 +1,69 @@
+{
+  "project_id": "3saL8oW3o7o",
+  "source_url": "https://www.youtube.com/shorts/3saL8oW3o7o",
+  "checked_at_utc": "2026-10-13T18:29:56.756453+00:00",
+  "user_confirmed_state": {
+    "best_version": "V5",
+    "audio_speed_accepted": true,
+    "targeted_pronunciation_correction_accepted": true,
+    "targeted_words": [
+      "životu",
+      "života"
+    ],
+    "user_status": "V5 accepted as best current audio",
+    "video_duration_seconds": 99.574,
+    "speakers": [
+      "SPEAKER_00",
+      "SPEAKER_01"
+    ]
+  },
+  "expected_best_filenames": {
+    "best_audio": "first_complete_hr_voice_track_v5_life_accent.wav",
+    "best_video": "LJUDI_IGRAJU_HR_KLONAUDIO_V5_LIFE_ACCENT_REVIEW.mp4",
+    "timeline": "LJUDI_IGRAJU_HR_V5_life_accent_timeline.json",
+    "subtitles": "LJUDI_IGRAJU_HR_V5_life_accent.srt"
+  },
+  "active_session_files": {
+    "best_audio": {
+      "present_in_active_kaggle_session": true,
+      "filename": "first_complete_hr_voice_track_v5_life_accent.wav",
+      "size_bytes": 4779596,
+      "sha256": "6165ff63dea4436b0f6ecfc70ac8979b3f19a1eee6b04e6a016111f2e5e6a5b5",
+      "git_storage": "excluded; use Kaggle output/dataset or external large-file storage"
+    },
+    "best_video": {
+      "present_in_active_kaggle_session": true,
+      "filename": "LJUDI_IGRAJU_HR_KLONAUDIO_V5_LIFE_ACCENT_REVIEW.mp4",
+      "size_bytes": 39088858,
+      "sha256": "0ad1a30c8e8e824bf1eb1597693fdcf509235a876a6923f13e23d7b6a306cdbe",
+      "git_storage": "excluded; use Kaggle output/dataset or external large-file storage"
+    },
+    "timeline": {
+      "present_in_active_kaggle_session": true,
+      "filename": "LJUDI_IGRAJU_HR_V5_life_accent_timeline.json",
+      "size_bytes": 8008,
+      "sha256": "9d581b309165562aee0d26c8e5bb8148bbb84969447dd406b13d13eaea73d4b5",
+      "git_storage": "excluded; use Kaggle output/dataset or external large-file storage"
+    },
+    "subtitles": {
+      "present_in_active_kaggle_session": true,
+      "filename": "LJUDI_IGRAJU_HR_V5_life_accent.srt",
+      "size_bytes": 1708,
+      "sha256": "db873d131a91eee5021621496a180d0f4ee3c86488d206c63cf96f84073a1494",
+      "git_storage": "excluded; use Kaggle output/dataset or external large-file storage"
+    }
+  },
+  "backup_archive": {
+    "filename": "Video_Prevoditelj_HR_NASTAVAK_2026-10-13.zip",
+    "size_bytes": 159401518,
+    "sha256": "6b3904787b50f1ee21688a247bbde6e47f73a4a1d1b9d15741b4064c18298b9c"
+  },
+  "rules": [
+    "Do not rerun full TTS for this accepted result.",
+    "Do not use *_fitted.wav segments; these contain forced speed changes.",
+    "Keep one distinct voice cache per source speaker.",
+    "Keep large WAV/MP4/model files out of ordinary Git commits.",
+    "Resume from V5 and make only targeted corrections if needed.",
+    "Do not add original Russian audio to final Croatian MP4."
+  ]
+}

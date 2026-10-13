@@ -6,6 +6,17 @@
     "source_language": "ru",
     "target_language": "hr",
     "project": "projects/3saL8oW3o7o__RU__ЛЮДИ ИГРАЮТ В ЖИЗНЬ. А КТО ИГРАЕТ ЛЮДЬМИ",
-    "status": "new"
+    "status": "audio_approved",
+    "last_updated": "2026-10-13",
+    "review_state": "user_approved_best_audio_v5",
+    "best_version": "V5",
+    "best_audio_filename": "first_complete_hr_voice_track_v5_life_accent.wav",
+    "best_video_filename": "LJUDI_IGRAJU_HR_KLONAUDIO_V5_LIFE_ACCENT_REVIEW.mp4",
+    "timeline_filename": "LJUDI_IGRAJU_HR_V5_life_accent_timeline.json",
+    "subtitle_filename": "LJUDI_IGRAJU_HR_V5_life_accent.srt",
+    "duration_seconds": 99.574,
+    "large_assets_note": "WAV/MP4/model files are intentionally excluded from ordinary Git; use the user-downloaded Kaggle backup archive or Kaggle dataset/output.",
+    "session_handoff": "docs/SESSION_HANDOFF_3saL8oW3o7o_2026-10-13.md",
+    "artifact_manifest": "projects/3saL8oW3o7o_artifact_manifest.json"
   }
 }
