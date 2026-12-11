@@ -2,6 +2,7 @@ import unittest
 
 from src.experimental.utterance_planner import (
     Sentence,
+    Utterance,
     group_utterances,
     plan_rendered_timeline,
 )
@@ -28,18 +29,18 @@ class UtterancePlannerTests(unittest.TestCase):
 
     def test_timeline_flags_overlap_without_speeding_audio(self):
         items = [
-            # Explicitly constructed as if already grouped.
-            group_utterances([Sentence(1, "A", 0.0, 1.0, "Prva.")])[0],
-            group_utterances([Sentence(2, "B", 1.5, 2.0, "Druga.")])[0],
+            Utterance("utt_0001", "A", 0.0, 1.0, "Prva.", (1,)),
+            Utterance("utt_0002", "B", 1.5, 2.0, "Druga.", (2,)),
         ]
         result = plan_rendered_timeline(
             items,
-            {"utt_0001": 2.0, "utt_0001": 2.0},
+            {"utt_0001": 2.0, "utt_0002": 0.4},
             video_duration_s=5.0,
         )
         self.assertEqual(result[0].status, "REVIEW")
         self.assertAlmostEqual(result[0].overlap_s, 0.5)
         self.assertEqual(result[0].end, 2.0)
+        self.assertEqual(result[1].status, "OK")
 
 
 if __name__ == "__main__":
